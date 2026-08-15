@@ -77,7 +77,7 @@ export default function App() {
       {/* top bar */}
       <div className="flex items-center justify-between px-4" style={{ background: t.topBar, height: 56 }}>
         <span style={{ color: t.text, fontSize: 21, fontWeight: 800, letterSpacing: -0.5 }}>
-          <span style={{ color: t.accent }}>⚡</span>MATCHROOT
+          <span style={{ color: t.accent }}>⚡</span>TOUCHLINE
         </span>
         <div className="flex items-center gap-2">
           <div className="flex items-center rounded-full overflow-hidden" style={{ background: t.pill, border: `1px solid ${t.pillBorder}`, height: 34 }}>
